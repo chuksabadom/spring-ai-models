@@ -1,0 +1,20 @@
+spring:
+  application:
+    name: SpringAIDemo
+  autoconfigure:
+    exclude:
+      - org.springframework.ai.autoconfigure.openai.OpenAiAutoConfiguration
+      - org.springframework.ai.autoconfigure.anthropic.AnthropicAutoConfiguration
+  ai:
+    chat:
+      enabled: false
+    # Uncomment and add your key if needed
+    openai:
+      api-key:
+    anthropic:
+      api-key:
+    ollama:
+      base-url: http://localhost:11434
+      chat:
+        options:
+          model: deepseek-coder-v2:16b
